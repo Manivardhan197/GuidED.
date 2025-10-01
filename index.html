@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GuidED — Home</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-gray-900 font-[Manrope]">
+  <!-- Navigation -->
+  <nav class="flex justify-between items-center px-6 py-4 bg-white/10 backdrop-blur-lg shadow-md">
+    <div class="flex items-center space-x-3">
+      <div class="w-10 h-10 flex items-center justify-center bg-blue-600 text-white rounded-full font-bold">Gd</div>
+      <h1 class="text-2xl font-extrabold text-white">GuidED</h1>
+    </div>
+    <div class="space-x-6">
+      <a href="index.html" class="text-white hover:text-blue-400">Home</a>
+      <a href="streams.html" class="text-white hover:text-blue-400">Streams</a>
+      <a href="resources.html" class="text-white hover:text-blue-400">Resources</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <main class="min-h-screen flex flex-col items-center justify-center p-6 bg-gradient-to-br from-blue-500 via-teal-500 to-purple-600">
+    <section class="text-center max-w-2xl bg-white/10 backdrop-blur-lg p-10 rounded-xl shadow-2xl">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-6">
+        Discover Streams. Explore Careers. Shape Your Future with GuidED.
+      </h1>
+      <p class="text-lg text-white/80 mb-8">
+        Clear, vibrant and distraction-free — helping students gain career clarity in minutes.
+      </p>
+      <a href="streams.html" class="inline-block bg-blue-600 text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-blue-700 transition-transform transform hover:scale-105">
+        Explore Now
+      </a>
+    </section>
+
+    <!-- Features -->
+    <section class="grid md:grid-cols-3 gap-6 mt-12 w-full max-w-5xl">
+      <div class="bg-white/10 backdrop-blur-lg p-6 rounded-xl text-center shadow-lg">
+        <h3 class="text-xl font-bold text-white mb-2">🔍 Explore</h3>
+        <p class="text-white/80">Search and compare streams & sub-paths.</p>
+      </div>
+      <div class="bg-white/10 backdrop-blur-lg p-6 rounded-xl text-center shadow-lg">
+        <h3 class="text-xl font-bold text-white mb-2">📈 Roadmaps</h3>
+        <p class="text-white/80">Short next steps for each path.</p>
+      </div>
+      <div class="bg-white/10 backdrop-blur-lg p-6 rounded-xl text-center shadow-lg">
+        <h3 class="text-xl font-bold text-white mb-2">📚 Resources</h3>
+        <p class="text-white/80">Trusted links to begin learning.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-white/70 bg-black/30">
+    © 2025 GuidED
+  </footer>
+</body>
+</html>

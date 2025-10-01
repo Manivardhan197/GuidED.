@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>GuidEd - Basic Coding</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script defer src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.x.x/dist/alpine.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+:root {
+  --primary:#2563EB;
+  --accent:#14B8A6;
+  --highlight:#F59E0B;
+  --bg-gradient: linear-gradient(135deg,#2563EB,#14B8A6,#9333EA);
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#64748B;
+  --radius:16px;
+  --shadow: 0 10px 28px rgba(16,24,40,0.08);
+  --glass: rgba(255,255,255,0.14);
+}
+body {
+  font-family:'Inter',sans-serif;
+  background:var(--bg-gradient);
+  color:var(--text);
+}
+.group .group-open\:block { display: none; }
+.group.is-open .group-open\:block { display: block; }
+.group .group-open\:rotate-180 { transform: rotate(0deg); }
+.group.is-open .group-open\:rotate-180 { transform: rotate(180deg); }
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#101622] dark:text-background-light">
+<main class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-12">
+<h2 class="text-4xl md:text-5xl font-extrabold mb-4">Basic Coding Resources</h2>
+<p class="text-lg text-white max-w-2xl mx-auto">Select your class to view coding videos.</p>
+</div>
+
+<!-- 7th Class - Scratch -->
+<div class="group mt-6" x-data="{ open: false }">
+  <div class="bg-white/50 rounded-xl shadow-lg hover:shadow-2xl cursor-pointer p-6 flex justify-between items-center" onclick="this.parentElement.classList.toggle('is-open')">
+    <h3 class="text-xl font-bold">7th Class</h3>
+    <svg class="group-open:rotate-180 transition-transform duration-300" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </div>
+  <div class="group-open:block p-6 border-t border-gray-200/50">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/8IrGQA0AdvA" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/zOa5o9Yq_ZU" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/tasLK8UrE88" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/VIpmkeqJhmQ" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/4XYiESFU3Jo" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/D-nW4jvzRr8" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/x14G4DCk4nY" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/VIpmkeqJhmQ" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- 8th Class - Python -->
+<div class="group mt-6" x-data="{ open: false }">
+  <div class="bg-white/50 rounded-xl shadow-lg hover:shadow-2xl cursor-pointer p-6 flex justify-between items-center" onclick="this.parentElement.classList.toggle('is-open')">
+    <h3 class="text-xl font-bold">8th Class</h3>
+    <svg class="group-open:rotate-180 transition-transform duration-300" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </div>
+  <div class="group-open:block p-6 border-t border-gray-200/50">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/8hly31xKli0" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/rfscVS0vtbw" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/YYXdXT2l-Gg" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/khKv-8q7YmY" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/6iF8Xb7Z3wQ" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/9Os0o3wzS_I" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/ohCDWZgNIU0" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/daefaLgNkw0" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- 9th Class - HTML/CSS/JS -->
+<div class="group mt-6" x-data="{ open: false }">
+  <div class="bg-white/50 rounded-xl shadow-lg hover:shadow-2xl cursor-pointer p-6 flex justify-between items-center" onclick="this.parentElement.classList.toggle('is-open')">
+    <h3 class="text-xl font-bold">9th Class</h3>
+    <svg class="group-open:rotate-180 transition-transform duration-300" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </div>
+  <div class="group-open:block p-6 border-t border-gray-200/50">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/UB1O30fR-EE" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/1Rs2ND1ryYc" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/hdI2bqOjy3c" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/3JluqTojuME" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/YFO-2vJf8p0" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/hdI2bqOjy3c" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/3JluqTojuME" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/1Rs2ND1ryYc" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- 10th Class - Java -->
+<div class="group mt-6" x-data="{ open: false }">
+  <div class="bg-white/50 rounded-xl shadow-lg hover:shadow-2xl cursor-pointer p-6 flex justify-between items-center" onclick="this.parentElement.classList.toggle('is-open')">
+    <h3 class="text-xl font-bold">10th Class</h3>
+    <svg class="group-open:rotate-180 transition-transform duration-300" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </div>
+  <div class="group-open:block p-6 border-t border-gray-200/50">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/GoXwIVyNvX0" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/grEKMHGYyns" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/8cm1x4bC610" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/GoXwIVyNvX0" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/8cm1x4bC610" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/grEKMHGYyns" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/GoXwIVyNvX0" allowfullscreen></iframe>
+      <iframe class="w-full h-48 rounded-lg" src="https://www.youtube.com/embed/grEKMHGYyns" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+</div>
+</main>
+</body>
+</html>
